@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QR Code Generator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="logo">QR Generator</div>
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li><a href="#">Features</a></li>
+      <li><a href="#">About</a></li>
+    </ul>
+  </nav>
+
+  <!-- Main Content -->
+  <main>
+    <h1>Number to QR Code</h1>
+    <div class="input-container">
+      <input type="text" id="numberInput" placeholder="Enter your number">
+      <button id="generateBtn">Generate QR</button>
+    </div>
+
+    <div class="qr-container" id="qrContainer">
+      <!-- QR Code will appear here -->
+    </div>
+  </main>
+
+  <script src="index.js"></script>
+</body>
+</html>
